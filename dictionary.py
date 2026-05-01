@@ -11,7 +11,9 @@ d_shallow = d1.copy()
 
 # Copy using deep copy
 d_deep = deepcopy(d1)
-
+a=32
+b=43
+c=63
 # Modify copies
 d_assign['age'] = 20
 d_shallow['name'] = "GRS"
